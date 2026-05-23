@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.b64
+.vscode/
+.idea/
+node_modules/
+.env
+.env.local

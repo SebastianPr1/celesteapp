@@ -1,0 +1,10 @@
+{
+  "name": "isa-cumple",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isa's birthday app — single-file web app with 3 minigames",
+  "scripts": {
+    "gen": "node scripts/generate-trivia.mjs",
+    "start": "open index.html"
+  }
+}
